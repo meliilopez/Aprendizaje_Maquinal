@@ -1,0 +1,11 @@
+Edad,Le gustan los perros,Le gusta la gravedad,Será astronauta
+<40,no,no,0
+<40,si,si,1
+<40,no,si,1
+<40,no,no,0
+>40,no,no,0
+>40,si,si,1
+>40,si,no,0
+>40,si,si,1
+>40,no,si,0
+>40,si,si,1
